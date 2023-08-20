@@ -1,1 +1,1 @@
-Welcome to the Simplepay wiki!
+Herzlich Willkommen im offiziellen SimplePay Wiki!
