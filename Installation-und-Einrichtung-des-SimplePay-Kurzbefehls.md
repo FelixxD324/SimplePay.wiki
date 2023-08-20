@@ -1,6 +1,6 @@
+Einrichtung:  
 
 
-Installation:
+1. Gehe in die Einstellungen des Kurzbefehls und gib deine Telefonnummer ein.
 
-Gehe in die Einstellungen des Kurzbefehls und gib deine Telefonnummer ein.
-Erstelle einen Kontakt mit dem Vornamen SimplePay
+2. Erstelle einen Kontakt mit dem Vornamen SimplePay
