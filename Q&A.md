@@ -20,7 +20,6 @@ SimplePay zielt darauf ab, diese Probleme zu lösen:
 Die Faszination für moderne Zahlungsmethoden und das Bestreben, ein sicheres Zahlungserlebnis zu schaffen, inspirierten die Gründung von SimplePay.
 
 - Begeisterung für Kartenzahlungen und moderne Technologie.
-- Ermöglichen einer breiten Nutzungsmöglichkeit wie in Österreich erlebt.
 
 ## 3. Verwendete Technologien
 
